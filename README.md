@@ -11,37 +11,40 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+1. First, open Autodesk Fusion 360 and create a new design file. 
+2. Set the units to inches and select the required plane to start a new sketch. 
+3. Draw the half-sectional profile of the wine glass using the Line and Arc tools. 
+4. Draw the upper bowl portion with an overall curved profile using the radii R2.113 
+inches and R2.261 inches.
+<img width="743" height="470" alt="image" src="https://github.com/user-attachments/assets/c8e5dade-563f-4b6e-8676-ae84754c909d" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+5. Maintain the top rim thickness as 0.148 inches and the top horizontal dimension as 
+0.721 inches. 
+6. Set the vertical dimension of the upper bowl portion to 1.986 inches. 
+7. Draw the narrow stem below the bowl and maintain its height as 1.501 inches. 
+8. Create the circular base profile with a horizontal dimension of 1.366 inches and a 
+thickness of 0.148 inches. 
+9. Maintain the additional horizontal dimension of 0.123 inches as shown in the 
+drawing. 
+10. Set the overall height of the wine glass to 3.520 inches. 
+11. Draw a vertical centre line and use it as the axis of rotation.
+<img width="760" height="461" alt="image" src="https://github.com/user-attachments/assets/1078e3ee-4e98-4a74-8085-9c99917f0ec0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+12. Select the Revolve command, choose the complete half-sectional profile and select 
+the centre line as the axis.
+<img width="759" height="464" alt="image" src="https://github.com/user-attachments/assets/c3d38ee4-8e8e-4dc0-a297-b0b13142a36a" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+13. Set the revolution angle to 360 degrees to create the complete wine glass shape. 
+14. Check the bowl, stem and base dimensions and make the necessary adjustments. 
+15. Finally, complete the 3D model and save the design.
+<img width="762" height="426" alt="image" src="https://github.com/user-attachments/assets/1f3ac275-8e98-46ca-982a-7904d88dce69" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+
+<img width="770" height="435" alt="image" src="https://github.com/user-attachments/assets/d58c8614-2c5c-47cf-b114-6392d25f82a2" />
+
 
 
 ## RESULT:
